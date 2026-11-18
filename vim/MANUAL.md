@@ -1,14 +1,12 @@
 # Vim 插件使用手册
 
-日常插件快捷键与功能速查。
-Vim 的 `<Leader>` 键为默认的反斜杠 `\`。
+日常插件快捷键与功能速查。Vim 的 `<Leader>` 键为默认的反斜杠 `\`。
 
 ---
 
 ## fzf.vim
 
-基于 fzf 与 ripgrep 的文件检索套件。
-配置文件：[vimrc_plugin](file:///home/laukalin/dotfiles/vimrc_plugin)
+基于 fzf 与 ripgrep 的文件检索套件。配置文件：[vimrc_plugin](file:///home/laukalin/dotfiles/vimrc_plugin)
 
 ### 快捷键
 
@@ -39,16 +37,11 @@ Vim 的 `<Leader>` 键为默认的反斜杠 `\`。
 
 ## coc.nvim
 
-LSP 代码补全、诊断与扩展平台。
-配置文件：[vimrc_plugin](file:///home/laukalin/dotfiles/vimrc_plugin)
+LSP 代码补全、诊断与扩展平台。配置文件：[vimrc_plugin](file:///home/laukalin/dotfiles/vimrc_plugin)
 
 ### 补全与代码片段
 
-- `<Tab>`：
-  补全菜单打开时向下选词；
-  在代码片段内时跳到下一个占位符；
-  光标前为空白字符时插入缩进；
-  其他情况触发补全。
+- `<Tab>`：补全菜单打开时向下选词；在代码片段内时跳到下一个占位符；光标前为空白字符时插入缩进；其他情况触发补全。
 - `<S-Tab>`：补全菜单打开时向上选词；在片段内跳到上一个占位符。
 - `<CR>`：确认选中补全项。
 - `<C-Space>`（终端下为 `<C-@>`）：手动呼出补全菜单。
@@ -101,10 +94,8 @@ LSP 代码补全、诊断与扩展平台。
 
 ## vim-easymotion
 
-屏幕可视区域光标快速跳转。
-配置文件：[vimrc_plugin](file:///home/laukalin/dotfiles/vimrc_plugin)
-已开启 smartcase，输入小写可匹配大写。
-跳转前缀默认为 `\\`（即双击 Leader 键）。
+屏幕可视区域光标快速跳转。配置文件：[vimrc_plugin](file:///home/laukalin/dotfiles/vimrc_plugin)
+已开启 smartcase，输入小写可匹配大写。跳转前缀默认为 `\\`（即双击 Leader 键）。
 
 ### 常用跳转
 
@@ -135,22 +126,21 @@ LSP 代码补全、诊断与扩展平台。
 
 ## vim-visual-multi
 
-多光标同时编辑支持（类似 VS Code 的 Ctrl-D 多光标功能）。
-配置文件：[vimrc_plugin](file:///home/laukalin/dotfiles/vimrc_plugin)
+多光标同时编辑支持（类似 VS
+Code 的 Ctrl-D 多光标功能）。配置文件：[vimrc_plugin](file:///home/laukalin/dotfiles/vimrc_plugin)
 前缀键已定制为 `\v`（避免与 EasyMotion 的 `\\` 冲突）。
 
 ### 1. 启动多光标
 
-- `<C-n>`：
-  普通模式下选中光标所在的词；
-  继续按 `<C-n>` 向后查找并选中下一个相同的词添加光标。
-- `v` 选中文本后按 `<C-n>`：
-  将选中的子串作为匹配目标，继续按 `<C-n>` 添加下一个匹配光标。
-- `\vj` / `\vk`（或 `<C-Down>` / `<C-Up>`）：
-  向下 / 向上在当前列垂直新增一个光标。
+- `<C-n>`：普通模式下选中光标所在的词；继续按 `<C-n>`
+  向后查找并选中下一个相同的词添加光标。
+- `v` 选中文本后按 `<C-n>`：将选中的子串作为匹配目标，继续按 `<C-n>`
+  添加下一个匹配光标。
+- `\vj` / `\vk`（或 `<C-Down>` /
+  `<C-Up>`）：向下 / 向上在当前列垂直新增一个光标。
 - `\vA`：选中当前文件中所有与当前词相同的匹配项并开启多光标。
-- `\vc`（可视模式）：
-  按 `V` 选中多行后按 `\vc`，在所选每行的开头直接生成一列光标。
+- `\vc`（可视模式）：按 `V` 选中多行后按
+  `\vc`，在所选每行的开头直接生成一列光标。
 
 ### 2. 多光标下的操作与编辑
 
@@ -169,8 +159,7 @@ LSP 代码补全、诊断与扩展平台。
 
 ## 代码折叠（Fold）
 
-缓冲区代码折叠与层级浏览。
-配置文件：[vimrc](file:///home/laukalin/dotfiles/vimrc)、[vimrc_plugin](file:///home/laukalin/dotfiles/vimrc_plugin)
+缓冲区代码折叠与层级浏览。配置文件：[vimrc](file:///home/laukalin/dotfiles/vimrc)、[vimrc_plugin](file:///home/laukalin/dotfiles/vimrc_plugin)
 当前 `vimrc` 默认设置 `nofoldenable`，可通过以下快捷键或命令按需启用。
 
 ### 折叠开闭与切换
@@ -200,29 +189,3 @@ LSP 代码补全、诊断与扩展平台。
 ### 语法折叠命令
 
 - `:Fold`：调用 CoC 语言服务器（如 `coc-json`）计算当前文件的语法折叠范围。
-
----
-
-## lightline.vim（中英文输入法状态与模式联动）
-
-状态栏输入法状态显示与中英文极速自动切换。  
-配置文件：[vimrc_plugin](file:///home/laukalin/dotfiles/vimrc_plugin)  
-依赖工具：Windows 端后台常驻守护服务 [`wsl-ime-daemon.exe`](file:///home/laukalin/dotfiles/bin/hosts/win11/README.md)（监听本地 TCP `8765` 端口）。
-
-### 1. 状态栏呈现说明
-
-在 Lightline 最右侧独立设立低调中性灰色色块（深灰底 + 中灰字，不喧宾夺主）：
-
-- `[zh]`：表示当前处于中文输入法状态。
-- `[en]`：表示当前处于英文输入法状态。
-- 位于状态栏绝对最末端（`... │ 编码与类型 │ 百分比 │ 行列号 │ [zh]`）。
-
-### 2. 中英文自动切换机制
-
-- **退出插入模式（`<Esc>`）**：
-  瞬间向 Windows 守护服务发送切英指令（Socket 传输 `<0.3ms`，零卡顿），将微软拼音直接切回英文模式，并在状态栏显示 `[en]`。
-  彻底避免在普通模式下移动光标（`h/j/k/l`）或执行命令（`dd`、`yy`）时误触中文拼音弹窗。
-- **打字中手动按 Shift 切换**：
-  在插入模式下自由按 `Shift` 键切换中英文。Vim 内部的非阻塞异步探针会自动在 150ms 内捕获状态变更并刷新状态栏指示。
-- **开机自启动与无感体验**：
-  Windows 端通过运行 [`install-startup.bat`](file:///home/laukalin/dotfiles/bin/hosts/win11/install-startup.bat) 实现开机静默常驻，内存占用仅 3~5MB，日常使用完全零感知。

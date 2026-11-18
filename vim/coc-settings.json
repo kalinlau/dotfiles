@@ -32,7 +32,8 @@
   "json.schemaDownload.trustedDomains": {
     "https://raw.githubusercontent.com": true,
     "https://www.schemastore.org": true,
-    "https://json.schemastore.org": true
+    "https://json.schemastore.org": true,
+    "http://json.schemastore.org": true
   },
   "eslint.probe": [
     "astro",
