@@ -17,8 +17,15 @@
       "command": "clangd",
       "rootPatterns": ["compile_flags.txt", "compile_commands.json"],
       "filetypes": ["c", "cc", "cpp", "c++", "objc", "objcpp"]
+    },
+    "ruff": {
+      "command": "ruff",
+      "args": ["server"],
+      "filetypes": ["python"],
+      "rootPatterns": ["pyproject.toml", "ruff.toml", ".ruff.toml", ".git"]
     }
   },
+  "python.formatting.provider": "none",
   "workspace.bottomUpFiletypes": ["python"],
   "workspace.rootPatterns": [
     "uv.lock",

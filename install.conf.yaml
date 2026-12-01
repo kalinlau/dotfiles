@@ -22,6 +22,7 @@
     ~/.gitignore_global:
     ~/.gitmessage:
     ~/.gnupg/gpg.conf:
+    ~/.gnupg/gpg-agent.conf:
     ~/.haskeline:
     ~/.hgrc:
     ~/.inputrc:
